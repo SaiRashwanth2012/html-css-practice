@@ -11,10 +11,13 @@
 
 body {
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    cursor: url('https://img.icons8.com/?size=100&id=Q83hBDdigOPW&format=png&color=000000') 8 8, auto;
     background-color: var(--bg);
+    background-image: url(bgicecube.gif);
     color: var(--text);
     margin: 20px;
     text-align: center;
+    
 }
 
 h1 {
@@ -48,4 +51,7 @@ a:hover {
 
 img {
     width: 400px;
+    border: 2.75px solid var(--steel-blue);
+    border-radius: 10px;
+    box-shadow: 0 6px 6px 0 rgba(5, 222, 175, 0.5);
 }
