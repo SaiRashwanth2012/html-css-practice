@@ -52,7 +52,7 @@ $gradient-top-right: linear-gradient(45deg, #4f7cacff, #c0e0deff, #162521ff, #3c
 $gradient-bottom-right: linear-gradient(135deg, #4f7cacff, #c0e0deff, #162521ff, #3c474bff, #9eefe5ff);
 $gradient-top-left: linear-gradient(225deg, #4f7cacff, #c0e0deff, #162521ff, #3c474bff, #9eefe5ff);
 $gradient-bottom-left: linear-gradient(315deg, #4f7cacff, #c0e0deff, #162521ff, #3c474bff, #9eefe5ff);
-$gradient-radial: radial-gradient(#4f7cacff, #c0e0deff, #162521ff, #3c474bff, #9eefe5ff);
+$gradient-radial: radial-gradient(#4f7cacff, #c0e0deff, #162521ff, #3c474bff, #9eefe5ff);*/
 
 body {
     font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
