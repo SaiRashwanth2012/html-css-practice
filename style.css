@@ -2,70 +2,24 @@
    Set once here, use anywhere with var(--name). */
 
 :root {
-    --bg: #13070C;
-    --text: #EFF9F0;
-    --mauve: #6B4D57;
-    --almond: #DDC8C4;
+    --bg: #162521;           /* Jet Black */
+    --text: #C0E0DE;         /* Frozen Water */
+    --steel-blue: #4F7CAC;   /* Steel Blue */
+    --iron-grey: #3C474B;    /* Iron Grey */
+    --soft-cyan: #9EEFE5;    /* Soft Cyan */
 }
 
-/* CSS HEX */
-/*--steel-blue: #4f7cacff;
---frozen-water: #c0e0deff;
---jet-black: #162521ff;
---iron-grey: #3c474bff;
---soft-cyan: #9eefe5ff;
-
-/* CSS HSL */
-/*--steel-blue: hsla(211, 37%, 49%, 1);
---frozen-water: hsla(176, 34%, 82%, 1);
---jet-black: hsla(164, 25%, 12%, 1);
---iron-grey: hsla(196, 11%, 26%, 1);
---soft-cyan: hsla(173, 72%, 78%, 1);
-
-/* SCSS HEX */
-/*$steel-blue: #4f7cacff;
-$frozen-water: #c0e0deff;
-$jet-black: #162521ff;
-$iron-grey: #3c474bff;
-$soft-cyan: #9eefe5ff;
-
-/* SCSS HSL */
-/*$steel-blue: hsla(211, 37%, 49%, 1);
-$frozen-water: hsla(176, 34%, 82%, 1);
-$jet-black: hsla(164, 25%, 12%, 1);
-$iron-grey: hsla(196, 11%, 26%, 1);
-$soft-cyan: hsla(173, 72%, 78%, 1);
-
-/* SCSS RGB */
-/*$steel-blue: rgba(79, 124, 172, 1);
-$frozen-water: rgba(192, 224, 222, 1);
-$jet-black: rgba(22, 37, 33, 1);
-$iron-grey: rgba(60, 71, 75, 1);
-$soft-cyan: rgba(158, 239, 229, 1);
-
-/* SCSS Gradient */
-/*$gradient-top: linear-gradient(0deg, #4f7cacff, #c0e0deff, #162521ff, #3c474bff, #9eefe5ff);
-$gradient-right: linear-gradient(90deg, #4f7cacff, #c0e0deff, #162521ff, #3c474bff, #9eefe5ff);
-$gradient-bottom: linear-gradient(180deg, #4f7cacff, #c0e0deff, #162521ff, #3c474bff, #9eefe5ff);
-$gradient-left: linear-gradient(270deg, #4f7cacff, #c0e0deff, #162521ff, #3c474bff, #9eefe5ff);
-$gradient-top-right: linear-gradient(45deg, #4f7cacff, #c0e0deff, #162521ff, #3c474bff, #9eefe5ff);
-$gradient-bottom-right: linear-gradient(135deg, #4f7cacff, #c0e0deff, #162521ff, #3c474bff, #9eefe5ff);
-$gradient-top-left: linear-gradient(225deg, #4f7cacff, #c0e0deff, #162521ff, #3c474bff, #9eefe5ff);
-$gradient-bottom-left: linear-gradient(315deg, #4f7cacff, #c0e0deff, #162521ff, #3c474bff, #9eefe5ff);
-$gradient-radial: radial-gradient(#4f7cacff, #c0e0deff, #162521ff, #3c474bff, #9eefe5ff);*/
-
 body {
-    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-    /* background-color: rgb(56, 56, 56); */
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
     background-color: var(--bg);
-    /* color: rgb(240, 240, 240); */
     color: var(--text);
     margin: 20px;
     text-align: center;
 }
 
 h1 {
-    background-color:rgb(2, 150, 255);
+    background-color: var(--steel-blue);
+    color: var(--text);
 }
 
 p, ul, ol, table {
@@ -75,24 +29,23 @@ p, ul, ol, table {
 }
 
 table {
-    background-color: black;
-    color:rgb(0, 157, 255);
+    background-color: var(--iron-grey);
+    color: var(--soft-cyan);
     width: 60%;
 }
 
 th, td {
-/*background-color: white;*/
-    border: 1px solid white;
+    border: 1px solid var(--text);
 }
 
 a {
-    color: cyan
+    color: var(--soft-cyan);
 }
 
-a:hover{
-    color:green
+a:hover {
+    color: var(--steel-blue);
 }
 
-img{
+img {
     width: 400px;
 }
